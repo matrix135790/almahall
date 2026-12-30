@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جرد الوردية — جرد السجائر وفلوس الوردية من الموبايل</title>
+<meta name="description" content="برنامج جرد السجائر كل وردية: تكتب الحالي والإضافة وآخر الوردية، والبرنامج يحسب المتباع والفلوس لوحده. من الموبايل، ومن غير ورق.">
+<meta name="theme-color" content="#087f72">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="جرد الوردية">
+<meta property="og:title" content="جرد الوردية — جرد السجائر وفلوس الوردية من الموبايل">
+<meta property="og:description" content="تكتب الحالي والإضافة وآخر الوردية، والبرنامج يحسب المتباع والفلوس لوحده.">
+<meta property="og:image" content="https://matrix135790.github.io/almahall/shot-sheet.jpg">
+<meta property="og:image:width" content="780">
+<meta property="og:image:height" content="1688">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14231f; --muted:#5b6f6a; --teal:#087f72; --teal-d:#06685e;
+  --line:#e3eae8; --soft:#f4f8f7; --page:#ffffff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--page);color:var(--ink);
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',Tahoma,'Noto Naskh Arabic',Arial,sans-serif;
+  font-size:17px;line-height:1.8;font-weight:500;
+}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+a{color:var(--teal)}
+img{max-width:100%}
+
+.top{display:flex;align-items:center;gap:10px;padding:20px 0 6px}
+.mark{width:10px;height:10px;border-radius:3px;background:var(--teal);flex:none}
+.brand{font-weight:700;font-size:16px;letter-spacing:-.1px}
+.brand small{display:block;font-size:12.5px;font-weight:500;color:var(--muted);line-height:1.4}
+
+.hero{padding:22px 0 30px;text-align:center}
+.eyebrow{margin:0;color:var(--teal);font-weight:700;font-size:14px;letter-spacing:.2px}
+h1{font-size:clamp(27px,7.2vw,40px);line-height:1.35;margin:8px 0 14px;font-weight:700;letter-spacing:-.4px}
+.lede{color:var(--muted);margin:0 auto 24px;max-width:30ch;font-size:17px}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:9px;max-width:340px;margin:0 auto;
+  background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:17px;
+  padding:15px 26px;border-radius:14px;min-height:54px;transition:background .15s ease;
+}
+.btn:hover{background:var(--teal-d)}
+.btn svg{width:21px;height:21px;flex:none}
+.try{display:inline-block;margin-top:16px;font-weight:500;font-size:15.5px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(8,127,114,.35);padding-bottom:1px}
+.under{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+
+.phone{width:min(302px,80vw);margin:30px auto 0;border-radius:30px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 26px 50px -26px rgba(14,58,52,.45)}
+.phone img{display:block;width:100%;height:auto}
+
+.sec{padding:32px 0;border-top:1px solid var(--line)}
+h2{font-size:22px;line-height:1.45;margin:0 0 18px;font-weight:700;letter-spacing:-.2px}
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding-right:30px;margin:0 0 15px;color:#20302c}
+.list li:last-child{margin-bottom:0}
+.list li::before{
+  content:"";position:absolute;right:2px;top:9px;width:7px;height:12px;
+  border:solid var(--teal);border-width:0 2px 2px 0;transform:rotate(45deg);border-radius:1px;
+}
+.list b{font-weight:700}
+
+.split{display:grid;gap:22px}
+.split .phone{margin:0 auto}
+@media(min-width:760px){
+  .split{grid-template-columns:1fr 292px;align-items:center;gap:36px}
+  .split .phone{width:292px;margin:0}
+  .hero{padding-top:14px}
+}
+
+.note{background:var(--soft);border-radius:18px;padding:20px 22px;color:#22322e;margin:0}
+.note strong{font-weight:700}
+
+.cta{background:var(--soft);border-radius:22px;padding:30px 22px;text-align:center;margin:34px 0 8px}
+.cta h2{margin:0 0 10px}
+.cta p{margin:0 0 22px;color:var(--muted)}
+.cta .btn{max-width:340px;margin:0 auto}
+.num{display:block;margin-top:16px;font-size:15px;color:var(--muted);direction:ltr}
+
+footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 40px;color:var(--muted);font-size:13.5px;text-align:center}
+footer .brand{font-size:14px;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand">جرد الوردية<small>جرد السجائر وفلوس كل وردية</small></span>
+  </div>
+
+  <section class="hero">
+    <p class="eyebrow">برنامج جرد الوردية</p>
+    <h1>جرد السجائر كل وردية من الموبايل</h1>
+    <p class="lede">تكتب الحالي والإضافة وآخر الوردية، والبرنامج يحسب المتباع والفلوس لوحده.</p>
+    <a class="btn" data-wa href="#contact">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.6 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.4-.3Z"/></svg>
+      كلمني على واتساب
+    </a>
+    <a class="try" href="https://matrix135790.github.io/shift-inventory/">جرّب البرنامج دلوقتي</a>
+    <p class="under">يفتح من المتصفح على أي موبايل، من غير تحميل.</p>
+    <div class="phone">
+      <img src="shot-sheet.jpg" width="780" height="1688" alt="شاشة آخر الوردية في البرنامج: كل صنف جنبه عدده في آخر الوردية والحالي" loading="eager">
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>إيه اللي بيعمله</h2>
+    <ul class="list">
+      <li><b>ورقة الوردية زي اللي انت متعوّد عليها،</b> بس على الموبايل: الصنف، الحالي، الإضافة، وآخر الوردية.</li>
+      <li><b>يحسب المتباع لوحده:</b> الحالي + الإضافة − آخر الوردية.</li>
+      <li><b>ولو حطيت سعر البيع لكل صنف مرة واحدة،</b> يحسب فلوس الوردية كلها.</li>
+      <li><b>تشارك ورقة الوردية صورة</b> على واتساب، لصاحب المحل أو للمحاسب.</li>
+      <li><b>كل وردية بتتحفظ،</b> وتقدر تفتح أي وردية قديمة وتشوفها.</li>
+      <li><b>نسخة احتياطية</b> تنزلها على تليفونك أو تبعتها لنفسك.</li>
+      <li><b>وضع ليلي،</b> وبحث على الصنف بالاسم بدل ما تلف في القايمة كلها.</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <div class="split">
+      <div>
+        <h2>ليه أحسن من الورقة</h2>
+        <ul class="list">
+          <li>مفيش جمع بالآلة الحاسبة، ومفيش غلط في الطرح.</li>
+          <li>مفيش ورق يضيع، ومفيش حد بيكتب الحاجة مرتين.</li>
+          <li>البيانات على تليفونك، والبرنامج بيفتح من غير نت.</li>
+        </ul>
+      </div>
+      <div class="phone">
+        <img src="shot-open.jpg" width="780" height="1688" alt="شاشة بدء الوردية في البرنامج: كل صنف جنبه عدد العلب اللي في الرف" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>لمين</h2>
+    <p class="note">لأي محل بيبيع سجائر وبيجرد الوردية: بقالة، ماركت، كشك، أو سوبر ماركت صغير. البرنامج بيمشي على طريقة الجرد اللي انت متعوّد عليها، مش بيغيّرها.</p>
+  </section>
+
+  <section class="cta" id="contact">
+    <h2>عايز تجربه في محلك؟</h2>
+    <p>ابعتلي على واتساب وأنا أجاوبك على أي سؤال.</p>
+    <a class="btn" data-wa href="#contact">كلمني على واتساب</a>
+    <span class="num" data-wa-number></span>
+  </section>
+
+  <footer>
+    <span class="brand">جرد الوردية</span><br>
+    الصفحة دي للتعريف ببرنامج جرد الوردية للسجائر.
+  </footer>
+
+</div>
+
+<script>
+  /* ============================================================
+     رقم الواتساب: غيّره من السطر اللي تحت وبس.
+     ============================================================ */
+  var WHATSAPP_NUMBER = "201029514306";   // 20 + الرقم من غير الصفر
+  /* ============================================================ */
+
+  (function () {
+    var url = "https://wa.me/" + WHATSAPP_NUMBER;
+    var pretty = "+" + WHATSAPP_NUMBER.slice(0, 2) + " " + WHATSAPP_NUMBER.slice(2, 5) + " " +
+                 WHATSAPP_NUMBER.slice(5, 8) + " " + WHATSAPP_NUMBER.slice(8);
+    var links = document.querySelectorAll("[data-wa]");
+    for (var i = 0; i < links.length; i++) { links[i].setAttribute("href", url); }
+    var nums = document.querySelectorAll("[data-wa-number]");
+    for (var j = 0; j < nums.length; j++) { nums[j].textContent = pretty; }
+  })();
+</script>
+</body>
+</html>
