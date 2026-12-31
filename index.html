@@ -80,6 +80,16 @@ h2{font-size:22px;line-height:1.45;margin:0 0 18px;font-weight:700;letter-spacin
 .note{background:var(--soft);border-radius:18px;padding:20px 22px;color:#22322e;margin:0}
 .note strong{font-weight:700}
 
+.links{display:grid;gap:12px;margin:0}
+.card{
+  display:block;text-decoration:none;color:inherit;background:var(--soft);
+  border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+}
+.card b{display:block;font-size:17px;color:var(--teal);margin-bottom:4px}
+.card span{display:block;font-size:14.5px;color:var(--muted);line-height:1.6}
+.card:hover{border-color:rgba(8,127,114,.35)}
+footer a{text-decoration:none}
+
 .cta{background:var(--soft);border-radius:22px;padding:30px 22px;text-align:center;margin:34px 0 8px}
 .cta h2{margin:0 0 10px}
 .cta p{margin:0 0 22px;color:var(--muted)}
@@ -108,6 +118,7 @@ footer .brand{font-size:14px;color:var(--ink)}
     </a>
     <a class="try" href="https://matrix135790.github.io/shift-inventory/">جرّب البرنامج دلوقتي</a>
     <p class="under">يفتح من المتصفح على أي موبايل، من غير تحميل.</p>
+    <p class="under" style="margin-top:6px"><a href="faq.html" style="font-weight:700">الأسئلة الشائعة</a> · <a href="https://matrix135790.github.io/shift-inventory/docs/guide-ar.pdf" style="font-weight:700">دليل الاستخدام (PDF)</a></p>
     <div class="phone">
       <img src="shot-sheet.jpg" width="780" height="1688" alt="شاشة آخر الوردية في البرنامج: كل صنف جنبه عدده في آخر الوردية والحالي" loading="eager">
     </div>
@@ -147,6 +158,20 @@ footer .brand{font-size:14px;color:var(--ink)}
     <p class="note">لأي محل بيبيع سجائر وبيجرد الوردية: بقالة، ماركت، كشك، أو سوبر ماركت صغير. البرنامج بيمشي على طريقة الجرد اللي انت متعوّد عليها، مش بيغيّرها.</p>
   </section>
 
+  <section class="sec" id="help">
+    <h2>الدليل والأسئلة الشائعة</h2>
+    <div class="links">
+      <a class="card" href="https://matrix135790.github.io/shift-inventory/docs/guide-ar.pdf">
+        <b>دليل الاستخدام (PDF)</b>
+        <span>من أول ما تحط البرنامج على الموبايل لحد ما تحفظ وردية وتعمل نسخة احتياطية — بالصور.</span>
+      </a>
+      <a class="card" href="faq.html">
+        <b>الأسئلة الشائعة</b>
+        <span>البيانات بتتسجل فين، لو الموبايل ضاع، النسخة الاحتياطية، السعر لما يتغير، وعدد غلط يتصلح إزاي.</span>
+      </a>
+    </div>
+  </section>
+
   <section class="cta" id="contact">
     <h2>عايز تجربه في محلك؟</h2>
     <p>ابعتلي على واتساب وأنا أجاوبك على أي سؤال.</p>
@@ -156,6 +181,7 @@ footer .brand{font-size:14px;color:var(--ink)}
 
   <footer>
     <span class="brand">جرد الوردية</span><br>
+    <a href="faq.html">الأسئلة الشائعة</a> · <a href="https://matrix135790.github.io/shift-inventory/docs/guide-ar.pdf">دليل الاستخدام (PDF)</a><br>
     الصفحة دي للتعريف ببرنامج جرد الوردية للسجائر.
   </footer>
 
